@@ -1,0 +1,42 @@
+<html>
+<head>
+<title>TESSERACT-X Demo</title>
+<style>
+  body { font-family: sans-serif; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; background-color: #f0f0f0; }
+  .container { text-align: center; background-color: white; padding: 30px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+  h1 { color: #333; }
+  p { color: #555; margin-bottom: 20px; }
+  button { padding: 10px 20px; font-size: 16px; cursor: pointer; background-color: #007bff; color: white; border: none; border-radius: 4px; transition: background-color 0.3s ease; }
+  button:hover { background-color: #0056b3; }
+  #output { margin-top: 20px; font-weight: bold; color: #28a745; }
+</style>
+</head>
+<body>
+
+<div class="container">
+  <h1>TESSERACT-X: Tarayıcı Tabanlı Yapay Zeka Destekli 4D Simülasyon Motoru</h1>
+  <p>Bu örnek, tarayıcıda yapay zeka destekli 4D simülasyon konseptini basitleştirilmiş bir şekilde göstermektedir.</p>
+  <button id="simulateButton">Simülasyon Başlat</button>
+  <div id="output"></div>
+</div>
+
+<script>
+  document.getElementById('simulateButton').addEventListener('click', () => {
+    const outputDiv = document.getElementById('output');
+    outputDiv.textContent = 'Simülasyon çalışıyor... (Yapay Zeka ve 4D hesaplamaları simüle ediliyor)';
+
+    // Gerçek bir TESSERACT-X entegrasyonu burada yer alırdı.
+    // Bu, tarayıcıda çalışan bir yapay zeka modelinin (örneğin, TensorFlow.js ile) 
+    // ve 4 boyutlu verilerin (zaman ve 3 uzay boyutu) işlenmesini içerirdi.
+    // Basitlik adına, burada bir gecikme ve statik bir çıktı simüle edilmektedir.
+
+    setTimeout(() => {
+      // Yapay zeka tarafından işlenmiş 4D simülasyon çıktısı simüle ediliyor.
+      outputDiv.textContent = 'Simülasyon tamamlandı! 4D veriler analiz edildi.';
+      outputDiv.style.color = '#28a745'; // Başarı rengi
+    }, 2000); // 2 saniye gecikme
+  });
+</script>
+
+</body>
+</html>
